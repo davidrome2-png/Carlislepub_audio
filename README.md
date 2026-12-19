@@ -9,6 +9,5 @@ site's hosting allowance.
 - `lost/` – lost pubs, named as on the site (`/lost/<name>.html`)
 
 The text is from carlislepubs.co.uk. Read by a computer voice made with
-[Piper](https://github.com/rhasspy/piper), voice "Northern English Male",
-licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/);
-these recordings are shared under the same licence.
+[Piper](https://github.com/rhasspy/piper), voice "Alba",
+licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
